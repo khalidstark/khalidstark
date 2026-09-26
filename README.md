@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Khalid 👋</h1>
 
 <p align="center">
-  Building AI-powered apps and tools — from Flutter products used by real students to browser-automation MCP servers. I also lead product direction and coordinate the teams that ship this work.
+  Building AI-powered apps and tools — from Flutter products used by real students to browser-automation MCP servers. I also lead product direction and coordinate teams that shaped real work.
 </p>
 
 <p align="center">
