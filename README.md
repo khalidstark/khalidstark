@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Khalid 👋</h1>
 
 <p align="center">
-  Building AI-powered apps and tools — from Flutter products used by real students to browser-automation MCP servers.
+  Building AI-powered apps and tools — from Flutter products used by real students to browser-automation MCP servers. I also lead product direction and coordinate the teams that ship this work.
 </p>
 
 <p align="center">
@@ -11,6 +11,9 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Product_Management-0052CC?style=flat&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Team_Management-2EA44F?style=flat&logo=slack&logoColor=white" />
 </p>
 
 ---
